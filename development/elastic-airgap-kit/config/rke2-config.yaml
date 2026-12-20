@@ -1,0 +1,4 @@
+# RKE2 configuration
+# Portable installation baseline
+
+write-kubeconfig-mode: "0600"

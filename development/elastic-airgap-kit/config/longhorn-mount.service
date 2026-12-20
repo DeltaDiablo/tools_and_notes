@@ -1,0 +1,14 @@
+[Unit]
+Description=Prepare shared mount propagation for Longhorn
+Before=rke2-server.service
+RequiresMountsFor=/var/lib/longhorn
+
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/mount --make-shared /
+ExecStart=/bin/sh -c 'mountpoint -q /var/lib/longhorn || mount --bind /var/lib/longhorn /var/lib/longhorn'
+ExecStart=/usr/bin/mount --make-rshared /var/lib/longhorn
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

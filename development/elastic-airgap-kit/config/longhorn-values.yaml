@@ -1,0 +1,11 @@
+# Longhorn 1.13.0
+# Single-node RKE2 development environment
+# NOT for production use
+
+persistence:
+  defaultClass: true
+  defaultClassReplicaCount: 1
+
+defaultSettings:
+  defaultReplicaCount: 1
+  defaultDataPath: /var/lib/longhorn

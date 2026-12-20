@@ -1,0 +1,19 @@
+# Elastic Cloud on Kubernetes (ECK) 3.6.0
+# Air-gapped RKE2 deployment
+
+installCRDs: true
+
+replicaCount: 1
+
+image:
+  repository: docker.elastic.co/eck/eck-operator
+  tag: "3.6.0"
+  pullPolicy: IfNotPresent
+
+resources:
+  limits:
+    cpu: "1"
+    memory: 1Gi
+  requests:
+    cpu: 100m
+    memory: 150Mi
