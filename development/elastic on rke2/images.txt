@@ -1,0 +1,9 @@
+# Elastic Stack 9.5.6 images (linux/amd64)
+# ECK operator image uses a separate version; add after checking operator.yml.
+docker.elastic.co/elasticsearch/elasticsearch:9.5.6
+docker.elastic.co/kibana/kibana:9.5.6
+docker.elastic.co/logstash/logstash:9.5.6
+docker.elastic.co/elastic-agent/elastic-agent:9.5.6
+docker.elastic.co/apm/apm-server:9.5.6
+docker.elastic.co/beats/heartbeat:9.5.6
+docker.elastic.co/beats/metricbeat:9.5.6

@@ -1,0 +1,16 @@
+---
+- name: Ensure namespace exists
+  block:
+    - name: Ensure namespace exists with Kubernetes module
+      kubernetes.core.k8s:
+        api_version: v1
+        kind: Namespace
+        name: "{{ es_namespace }}"
+        state: present
+
+  rescue:
+    - name: Ensure namespace exists with kubectl fallback
+      command: kubectl create namespace {{ es_namespace }}
+      register: ns_create
+      failed_when: false
+      changed_when: "'created' in ns_create.stdout or 'created' in ns_create.stderr"

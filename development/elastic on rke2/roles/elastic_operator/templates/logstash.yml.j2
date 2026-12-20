@@ -1,0 +1,24 @@
+apiVersion: logstash.k8s.elastic.co/v1alpha1
+kind: Logstash
+metadata:
+  name: {{ logstash_name }}
+  namespace: {{ es_namespace }}
+spec:
+  version: 9.5.6
+  count: 3
+  elasticsearchRefs:
+    - ClusterName: {{ es_cluster_name }}
+  pipelines:
+    - pipeline.id: main
+      config.string: |
+        input { beats { port => 5044 } }
+        output {
+          elasticsearch {
+            hosts => ["https://{{ es_cluster_name }}-es-http.{{ es_namespace }}.svc:9200"]
+            ssl => true
+            cacert => "/usr/share/logstash/config/es-ca/{{ es_cluster_name }}-ca.crt"
+            user => "elastic"
+            password => "${ES_PASSWORD}"
+          }
+        }
+  volumeClaimTemplates: []

@@ -1,0 +1,18 @@
+---
+- name: Retrieve elastic password secret (base64)
+  command: >
+    kubectl get secret {{ es_cluster_name }}-es-elastic-user
+    -n {{ es_namespace }}
+    -o jsonpath="{.data.elastic}"
+  register: es_pw_raw
+
+- name: Decode elastic password
+  set_fact:
+    elastic_password: "{{ es_pw_raw.stdout | b64decode }}"
+
+- name: Write password to file
+  when: write_password_file
+  copy:
+    dest: "{{ es_password_output_file }}"
+    content: "{{ elastic_password }}"
+    mode: '0600'

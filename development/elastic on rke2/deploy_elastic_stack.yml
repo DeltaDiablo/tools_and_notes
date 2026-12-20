@@ -1,0 +1,13 @@
+---
+- hosts: localhost
+  gather_facts: false
+
+  vars_files:
+    - group_vars/all.yml
+
+  roles:
+    - elastic_namespace
+    - elastic_operator
+    - elastic_password
+    - elastic_ca
+    - elastic_stack_deploy

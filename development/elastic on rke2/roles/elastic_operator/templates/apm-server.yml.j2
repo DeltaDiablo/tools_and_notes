@@ -1,0 +1,23 @@
+apiVersion: apm.k8s.elastic.co/v1
+kind: ApmServer
+metadata:
+  name: apm-prod
+  namespace: elastic-system
+spec:
+  version: 9.5.6
+  count: 2
+  elasticsearchRefs:
+    - name: es-prod
+  image: {{ apm_image }}
+  podTemplate:
+    spec:
+      imagePullSecrets:
+        - name: {{ registry_secret }}
+      securityContext:
+        runAsUser: 0
+
+      
+  http:
+    tls:
+      selfSignedCertificate:
+        disabled: false

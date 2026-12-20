@@ -1,0 +1,20 @@
+---
+
+#declare the manifests to be applied for the Elastic Stack as a variable to use with each loop
+- set_fact:
+    elastic_stack_manifests:
+      - manifests/elasticsearch.yml
+      - manifests/kibana.yml
+      - manifests/fleet-server.yml
+      - manifests/apm-server.yml
+      - manifests/metricbeat.yml
+      - manifests/heartbeat.yml
+      - manifests/logstash.yml
+      - manifests/elastic-agent-daemonset.yml
+
+- name: Apply Elastic Stack manifests
+  command: kubectl apply -f {{ item }}
+  loop:
+    - "{{ elastic_stack_manifests }}"
+
+

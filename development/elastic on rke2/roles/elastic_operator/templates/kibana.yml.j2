@@ -1,0 +1,14 @@
+apiVersion: kibana.k8s.elastic.co/v1
+kind: Kibana
+metadata:
+  name: {{ kibana_name }}
+  namespace: {{ es_namespace }}
+spec:
+  version: 9.5.6
+  count: 2
+  elasticsearchRef:
+    name: es-prod
+  http:
+    tls:
+      selfSignedCertificate:
+        disabled: false

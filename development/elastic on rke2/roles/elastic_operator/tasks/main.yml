@@ -1,0 +1,65 @@
+# 1. Apply CRDs
+- name: Apply Elastic CRDs
+  command: kubectl apply -f manifests/crds.yml
+
+# 2. Template operator manifest
+- name: Template operator manifest
+  template:
+    src: operator.yml.j2
+    dest: /tmp/operator.yml
+
+# 3. Apply operator
+- name: Apply Elastic Operator manifest
+  command: kubectl apply -f /tmp/operator.yml
+
+# 4. Wait for operator pod to appear
+- name: Wait for operator pod to be created
+  command: kubectl get pods -n {{ es_namespace }} -l control-plane=elastic-operator
+  register: operator_pods
+  retries: 20
+  delay: 10
+  until: operator_pods.stdout.find("elastic-operator") != -1
+
+# 5. Wait for operator pod to be Ready
+- name: Wait for operator pod to be Ready
+  command: kubectl wait --for=condition=ready pod -l control-plane=elastic-operator -n {{ es_namespace }} --timeout=120s
+
+- name: Check templates directory
+  command: ls -1 "{{ role_path }}/templates"
+  register: template_dir_contents
+  ignore_errors: true
+
+- debug:
+    var: template_dir_contents.stdout_lines
+
+
+# 6. Dynamically discover stack manifests
+- name: Discover Elastic stack manifests
+  find:
+    paths: "{{ role_path }}/templates"
+    patterns: "*.j2"
+  register: manifest_files
+
+- name: Build manifest list
+  set_fact:
+    elastic_stack_manifests: "{{ manifest_files.files
+                                 | map(attribute='path')
+                                 | map('basename')
+                                 | reject('equalto', 'operator.yml.j2')
+                                 | list }}"
+- debug:
+    var: role_path
+- debug:
+    var: elastic_stack_manifests
+
+# 7. Template stack manifests
+- name: Template Elastic stack manifests
+  template:
+    src: "{{ item }}"
+    dest: "/tmp/{{ item | regex_replace('.j2$', '') }}"
+  loop: "{{ elastic_stack_manifests }}"
+
+# 8. Apply stack manifests
+- name: Apply Elastic stack manifests
+  command: kubectl apply -f "/tmp/{{ item | regex_replace('.j2$', '') }}"
+  loop: "{{ elastic_stack_manifests }}"

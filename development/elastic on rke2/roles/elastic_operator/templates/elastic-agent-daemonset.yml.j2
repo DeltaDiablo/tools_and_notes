@@ -1,0 +1,15 @@
+apiVersion: agent.k8s.elastic.co/v1
+kind: Agent
+metadata:
+  name: {{ elastic_agent_name }}
+  namespace: {{ es_namespace }}
+spec:
+  version: 9.5.6
+  mode: daemon
+  elasticsearchRefs:
+  - name: {{ es_cluster_name }}
+  daemonSet:
+    podTemplate:
+      spec:
+        nodeSelector:
+          node-type: hot

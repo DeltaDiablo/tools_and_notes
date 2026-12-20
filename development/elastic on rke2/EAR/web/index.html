@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Elasticsearch Artifact Repository</title>
+
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+
+      body {
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 0 24px;
+        font-family: Tahoma, Geneva, sans-serif;
+        line-height: 1.6;
+      }
+
+      h1 {
+        margin-bottom: 6px;
+      }
+
+      h2 {
+        margin-top: 30px;
+        border-bottom: 1px solid #777;
+        padding-bottom: 6px;
+      }
+
+      .subtitle {
+        opacity: 0.8;
+      }
+
+      .status {
+        margin: 24px 0;
+        padding: 16px 20px;
+        border-left: 5px solid #2e7d32;
+        background-color: rgba(46, 125, 50, 0.12);
+      }
+
+      .status-indicator {
+        color: #2e7d32;
+        font-weight: bold;
+      }
+
+      .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+      }
+
+      .info-card,
+      .artifact {
+        padding: 16px;
+        border: 1px solid rgba(128, 128, 128, 0.4);
+        border-radius: 6px;
+        background-color: rgba(128, 128, 128, 0.08);
+      }
+
+      .artifact {
+        margin-bottom: 8px;
+      }
+
+      .artifact a {
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .artifact-type {
+        opacity: 0.7;
+        font-size: 0.9em;
+        margin-left: 8px;
+      }
+
+      .button {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 11px 18px;
+        background-color: #1976d2;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+      }
+
+      .button:hover {
+        background-color: #125ea8;
+      }
+
+      #artifact-status {
+        opacity: 0.75;
+      }
+
+      .error {
+        color: #c62828;
+      }
+
+      footer {
+        margin-top: 45px;
+        padding-top: 15px;
+        border-top: 1px solid #777;
+        font-size: 0.9em;
+        opacity: 0.75;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Elasticsearch Artifact Repository</h1>
+
+      <p class="subtitle">
+        Internal artifact repository for offline Elastic Stack deployments.
+      </p>
+    </header>
+
+    <div class="status">
+      <span class="status-indicator">● Repository Online</span>
+
+      <p>
+        EAR is available and ready to provide artifacts for disconnected
+        deployments.
+      </p>
+    </div>
+
+    <h2>Repository Information</h2>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <strong>Supported Elastic Version</strong><br />
+        Elastic Stack 9.5.5
+      </div>
+
+      <div class="info-card">
+        <strong>Deployment Environment</strong><br />
+        Kubernetes / RKE2
+      </div>
+
+      <div class="info-card">
+        <strong>Repository Mode</strong><br />
+        Offline / Air-Gapped
+      </div>
+    </div>
+
+    <h2>Artifact Downloads</h2>
+
+    <p>
+      Browse the complete repository directly or select an available artifact
+      below.
+    </p>
+
+    <a class="button" href="/downloads/"> Browse Artifact Repository </a>
+
+    <h2>Repository Contents</h2>
+
+    <p id="artifact-status">Reading repository contents...</p>
+
+    <div id="artifact-list"></div>
+
+    <h2>Having Problems?</h2>
+
+    <p>
+      If an artifact cannot be downloaded or the repository reports an
+      application error, verify the EAR workload and supporting services in the
+      RKE2 cluster.
+    </p>
+
+    <footer>
+      <strong>EAR</strong> - Elasticsearch Artifact Repository<br />
+      Elastic Stack 9.5.5 | Kubernetes / RKE2 | Offline Repository
+    </footer>
+
+    <script>
+      async function loadArtifacts() {
+        const list = document.getElementById("artifact-list");
+        const status = document.getElementById("artifact-status");
+
+        try {
+          const response = await fetch("/api/artifacts/");
+
+          if (!response.ok) {
+            throw new Error(`Repository returned HTTP ${response.status}`);
+          }
+
+          const artifacts = await response.json();
+
+          const visibleArtifacts = artifacts
+            .filter((item) => item.name !== "../")
+            .sort((a, b) => a.name.localeCompare(b.name));
+
+          if (visibleArtifacts.length === 0) {
+            status.textContent = "No artifacts are currently available.";
+            return;
+          }
+
+          status.textContent = `${visibleArtifacts.length} artifact entries available`;
+
+          visibleArtifacts.forEach((item) => {
+            const entry = document.createElement("div");
+            entry.className = "artifact";
+
+            const link = document.createElement("a");
+
+            const cleanName = item.name.replace(/\/+$/, "");
+
+            const encodedName = cleanName
+              .split("/")
+              .map((part) => encodeURIComponent(part))
+              .join("/");
+
+            link.href =
+              item.type === "directory"
+                ? `/downloads/${encodedName}/`
+                : `/downloads/${encodedName}`;
+
+            link.textContent = cleanName;
+
+            const type = document.createElement("span");
+            type.className = "artifact-type";
+
+            if (item.type === "directory") {
+              type.textContent = "Directory";
+            } else {
+              type.textContent = "Artifact";
+            }
+
+            entry.appendChild(link);
+            entry.appendChild(type);
+            list.appendChild(entry);
+          });
+        } catch (error) {
+          console.error("Unable to read EAR repository:", error);
+
+          status.textContent = "Unable to retrieve repository contents.";
+
+          status.className = "error";
+        }
+      }
+
+      loadArtifacts();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+- name: Retrieve Elasticsearch CA (base64)
+  command: >
+    kubectl get secret {{ es_cluster_name }}-es-http-certs-public
+    -n {{ es_namespace }}
+    -o jsonpath="{.data.ca\\.crt}"
+  register: es_ca_raw
+
+- name: Decode CA
+  set_fact:
+    es_ca: "{{ es_ca_raw.stdout | b64decode }}"
+
+- name: Write CA to file
+  copy:
+    dest: "{{ es_ca_output_file }}"
+    content: "{{ es_ca }}"
+    mode: '0644'

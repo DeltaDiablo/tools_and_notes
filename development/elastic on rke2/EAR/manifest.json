@@ -1,0 +1,447 @@
+{
+    "artifacts": {
+        "diagnostic-configuration-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "1aed8b2e7de5adcf41a2628829e2b168f33577f3152beb129b97790dd6560af6",
+            "decoded_size": 8441,
+            "encoded_sha256": "73710c800774da1912cad1eba70e7ca13c31d36ae064bfdc58c1872cf1bfce7d",
+            "encoded_size": 1142,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-configuration-v1/73710c800774da1912cad1eba70e7ca13c31d36ae064bfdc58c1872cf1bfce7d"
+        },
+        "diagnostic-endpointelf-v1-blocklist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "3a2047d690390651ed7af1da615a0b08d4bc0dfee917e24aa8d491938745c63a",
+            "decoded_size": 531,
+            "encoded_sha256": "b47fbfc89487591ec6b83eb715ba3bcfac32a9e8e0f1ecb68c52c0283875f5d6",
+            "encoded_size": 347,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointelf-v1-blocklist/b47fbfc89487591ec6b83eb715ba3bcfac32a9e8e0f1ecb68c52c0283875f5d6"
+        },
+        "diagnostic-endpointelf-v1-exceptionlist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "e3eb12da99e044ecc7d50cea407bf17f33c546e5309aa7ee661234baed2b7750",
+            "decoded_size": 15,
+            "encoded_sha256": "30aeab4ad131ea70bd21e9c2e9528b4d178279aa3c8fe6de57c5645e49a185a9",
+            "encoded_size": 23,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointelf-v1-exceptionlist/30aeab4ad131ea70bd21e9c2e9528b4d178279aa3c8fe6de57c5645e49a185a9"
+        },
+        "diagnostic-endpointelf-v1-model": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "885020b5bb99b3b875f51678efae67874bae37bfcc0036ad86bd2f7cbf767824",
+            "decoded_size": 68,
+            "encoded_sha256": "98611a30e1ce18f374d6e3d81934581f475cf644cf56434120915de660ca6a6b",
+            "encoded_size": 68,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointelf-v1-model/98611a30e1ce18f374d6e3d81934581f475cf644cf56434120915de660ca6a6b"
+        },
+        "diagnostic-endpointmacho-v1-blocklist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "98a87a375e91dcf50c31fe73e538192f72ad40d925d9e142e997ed45203dc53f",
+            "decoded_size": 598,
+            "encoded_sha256": "5e0cbcbcc1b63c0b89a85c80b1a7622d29d1d5cd94a4738e5fd21d61fc823758",
+            "encoded_size": 384,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointmacho-v1-blocklist/5e0cbcbcc1b63c0b89a85c80b1a7622d29d1d5cd94a4738e5fd21d61fc823758"
+        },
+        "diagnostic-endpointmacho-v1-exceptionlist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "6a9490aa544c430d4bf53127c293da6e909de6dd5f9a0b448de9e603fdfffab7",
+            "decoded_size": 3924989,
+            "encoded_sha256": "43d1df9d72e740b0c3a1898e563980ef3f3828960ca877fc3393909e657c6c38",
+            "encoded_size": 2227043,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointmacho-v1-exceptionlist/43d1df9d72e740b0c3a1898e563980ef3f3828960ca877fc3393909e657c6c38"
+        },
+        "diagnostic-endpointmacho-v1-model": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "d8a01c381c1399365ac30e5995f56f52aeb67ae65d736c262b2a126977d53933",
+            "decoded_size": 20643748,
+            "encoded_sha256": "f2d6ca7d477c2c468d2f4a925b70369e6a9e31e4563ef1f77bd4ddc215857afb",
+            "encoded_size": 8339880,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointmacho-v1-model/f2d6ca7d477c2c468d2f4a925b70369e6a9e31e4563ef1f77bd4ddc215857afb"
+        },
+        "diagnostic-endpointpe-v4-blocklist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "338eb3e0d0c2b7efcd291ca270a0a6188d3632a25c7a8dc5d020fdb44293e12f",
+            "decoded_size": 464,
+            "encoded_sha256": "02ffbee79a29413f8479aa0e3106acd2a5aa5cad366364da1ea30b59125d8667",
+            "encoded_size": 310,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointpe-v4-blocklist/02ffbee79a29413f8479aa0e3106acd2a5aa5cad366364da1ea30b59125d8667"
+        },
+        "diagnostic-endpointpe-v4-exceptionlist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "535a6e4ddd10248431c92a14e75e6fd801889c585b3794a1c5f66de29a917f2d",
+            "decoded_size": 3924989,
+            "encoded_sha256": "ee9030ae931ec65c7e59294e0193507b65bf422e82e7ac6bf0f7eede0c4cbca6",
+            "encoded_size": 2227199,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointpe-v4-exceptionlist/ee9030ae931ec65c7e59294e0193507b65bf422e82e7ac6bf0f7eede0c4cbca6"
+        },
+        "diagnostic-endpointpe-v4-model": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "9f4ef0f516df05ca6b2d27a1e8a1095aa6043b3c19f204cd94b3c066a9225bc7",
+            "decoded_size": 18347700,
+            "encoded_sha256": "6bd49e0ac39bd8d60dcfebbc16a61001a6b81feb33005f3f72ff451f608b91e0",
+            "encoded_size": 6970620,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-endpointpe-v4-model/6bd49e0ac39bd8d60dcfebbc16a61001a6b81feb33005f3f72ff451f608b91e0"
+        },
+        "diagnostic-malware-signature-v1-linux": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "46aa4e8b6baa4aaae11dda30160a3ae64049a81cadc23676ebc475cac162738f",
+            "decoded_size": 648040,
+            "encoded_sha256": "3338fc78f8c5c590e8a4f85caa0b7a75d08c490bafab5a8d76299605ca33bc14",
+            "encoded_size": 159608,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-malware-signature-v1-linux/3338fc78f8c5c590e8a4f85caa0b7a75d08c490bafab5a8d76299605ca33bc14"
+        },
+        "diagnostic-malware-signature-v1-macos": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "4fc3bcaf4d4fa8540bb045db5508061450759841fffa089f15d3f802c0abcbf5",
+            "decoded_size": 127818,
+            "encoded_sha256": "9805ef44556a16422042c2b940077b9348d86703b27abc3fdf4774ebffc1caa2",
+            "encoded_size": 35112,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-malware-signature-v1-macos/9805ef44556a16422042c2b940077b9348d86703b27abc3fdf4774ebffc1caa2"
+        },
+        "diagnostic-malware-signature-v1-windows": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "142949655b42a0fab2d4115cd5046863a07a198d6c7cb8798c568b87f2f2b93a",
+            "decoded_size": 2300966,
+            "encoded_sha256": "5f463e54e27148a23743c69ebdad0c7786ee39d3c72999bd1999e18ee44d8529",
+            "encoded_size": 440570,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-malware-signature-v1-windows/5f463e54e27148a23743c69ebdad0c7786ee39d3c72999bd1999e18ee44d8529"
+        },
+        "diagnostic-ransomware-v1-linux": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "3e91ba89ea623d8908f85206c91f73da5304ab25cb54adf909ad7524ecfc6d28",
+            "decoded_size": 261487,
+            "encoded_sha256": "b3f50735c61fc362a515a084720f9b32e11411cfb95f56d5fc8ad3c8ba31045f",
+            "encoded_size": 40512,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-ransomware-v1-linux/b3f50735c61fc362a515a084720f9b32e11411cfb95f56d5fc8ad3c8ba31045f"
+        },
+        "diagnostic-ransomware-v1-macos": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "1167e062081bf86074e5360138dded63dd2dd9355728381f2763a8d32c4d422f",
+            "decoded_size": 261055,
+            "encoded_sha256": "03eead4dbe7cf5fe595e58b87d0448426c2ece4148d5f24bd138ab26ed3b34d6",
+            "encoded_size": 40511,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-ransomware-v1-macos/03eead4dbe7cf5fe595e58b87d0448426c2ece4148d5f24bd138ab26ed3b34d6"
+        },
+        "diagnostic-ransomware-v1-windows": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "9636fb1bda16d4dc236d40d2aeb379f30d81276028e9b3048002e3ca6a83dfb5",
+            "decoded_size": 257385,
+            "encoded_sha256": "f9e0f95dc4d5135fdc338e2f909ff187479c103623f95a0189ca52e2f1f24c7e",
+            "encoded_size": 38585,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-ransomware-v1-windows/f9e0f95dc4d5135fdc338e2f909ff187479c103623f95a0189ca52e2f1f24c7e"
+        },
+        "diagnostic-rules-linux-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "555f044748635c36919c620bb4e903fdeed2ab1915391b02967ed577ee7621f6",
+            "decoded_size": 920712,
+            "encoded_sha256": "a2442bb36db939f3abf9aecaf08559e0fde547389ef27e35a53385b67b9142ba",
+            "encoded_size": 190692,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-rules-linux-v1/a2442bb36db939f3abf9aecaf08559e0fde547389ef27e35a53385b67b9142ba"
+        },
+        "diagnostic-rules-macos-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "a1e6bc49799721d0cb0a7e05a03628567d93b6fd1ed6dc52e99d68532cc55a4a",
+            "decoded_size": 871284,
+            "encoded_sha256": "16584d0b0f5ecd834a3d0e962b6f899ae8eb7d03aff03893a97d4c108f39cb68",
+            "encoded_size": 159019,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-rules-macos-v1/16584d0b0f5ecd834a3d0e962b6f899ae8eb7d03aff03893a97d4c108f39cb68"
+        },
+        "diagnostic-rules-windows-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "8d615f658e9566ca20b614c8f55b724e2adeee0bb2c9d36ae809fde95e317846",
+            "decoded_size": 3172663,
+            "encoded_sha256": "bfadd2d1596dd13aba56666412cfe7babbc2ee38b3c38ba77b86c182db7b3b81",
+            "encoded_size": 724078,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/diagnostic-rules-windows-v1/bfadd2d1596dd13aba56666412cfe7babbc2ee38b3c38ba77b86c182db7b3b81"
+        },
+        "endpointelf-v1-blocklist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "0d4754c43a899fb1e8389d36e95c87b1ed852661fc007041d41b45929a3b34f4",
+            "decoded_size": 986,
+            "encoded_sha256": "ac2d9422b1b393944685126590282d9a801bf8150187f723408a3d51e368bc2d",
+            "encoded_size": 310,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointelf-v1-blocklist/ac2d9422b1b393944685126590282d9a801bf8150187f723408a3d51e368bc2d"
+        },
+        "endpointelf-v1-exceptionlist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "eb9689f4e89f0b8b88f6fde235f1d5d9329c3056a21e6f451e36f23604ff8394",
+            "decoded_size": 16,
+            "encoded_sha256": "277de851fee8bb4e612bcaaf1f155518936d633567dd8c0a209ea131ba634f45",
+            "encoded_size": 24,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointelf-v1-exceptionlist/277de851fee8bb4e612bcaaf1f155518936d633567dd8c0a209ea131ba634f45"
+        },
+        "endpointelf-v1-model": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "ae9943982909af94f2bef6f2418b103935ac731db362dd74de9bfe4b490c61cf",
+            "decoded_size": 69,
+            "encoded_sha256": "ca945fb4b8e2eb3a768d5600449805df173ca757e803f6030c848396484ac2f2",
+            "encoded_size": 69,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointelf-v1-model/ca945fb4b8e2eb3a768d5600449805df173ca757e803f6030c848396484ac2f2"
+        },
+        "endpointmacho-v1-blocklist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "8b68f0ca0db00e2b4b3bba242954d0faf3a579fbb351e89753bcb44d3a5557f6",
+            "decoded_size": 32758,
+            "encoded_sha256": "cb6a7dd74f81c1b4cfa17afdd07c1a7cc244310d24dd1bc894e96ed056681655",
+            "encoded_size": 18980,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointmacho-v1-blocklist/cb6a7dd74f81c1b4cfa17afdd07c1a7cc244310d24dd1bc894e96ed056681655"
+        },
+        "endpointmacho-v1-exceptionlist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "32d01d0c7b660bb8f7754136d3163c8e567e79b9c871c9ade82abbfcb9e9e3a8",
+            "decoded_size": 3924989,
+            "encoded_sha256": "7825c9559bfdebb076c6e72f116712d7468e38abfbb390d817095d780403c2d0",
+            "encoded_size": 2227112,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointmacho-v1-exceptionlist/7825c9559bfdebb076c6e72f116712d7468e38abfbb390d817095d780403c2d0"
+        },
+        "endpointmacho-v1-model": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "6d67c87c93684bad74bc0573494c80ec5ea50bebe63189e12d8958515646feb3",
+            "decoded_size": 20643747,
+            "encoded_sha256": "7220822cb2d91d7322f0cad5b218ed086af0f2d1adcd8fd916bc330f63a52bae",
+            "encoded_size": 8339880,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointmacho-v1-model/7220822cb2d91d7322f0cad5b218ed086af0f2d1adcd8fd916bc330f63a52bae"
+        },
+        "endpointpe-v4-blocklist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "d7449b0b3a6bb064df300cf8bee643de41cb401d3621020e875f59ef620181e2",
+            "decoded_size": 3924989,
+            "encoded_sha256": "23cb7c619557b545a22f9a98f1f9ab986cbca24a1d8ca441077474b73a5ce3c4",
+            "encoded_size": 2227235,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointpe-v4-blocklist/23cb7c619557b545a22f9a98f1f9ab986cbca24a1d8ca441077474b73a5ce3c4"
+        },
+        "endpointpe-v4-exceptionlist": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "78d84fe8dc572f5ae0d7af25b9b2a50eec5c3aca9d917a21e339bba0341cc153",
+            "decoded_size": 3929746,
+            "encoded_sha256": "c65b716f6fb8b4453629d6b46b51f947078649d9cd5a016be88cbf04f84f87f4",
+            "encoded_size": 2230176,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointpe-v4-exceptionlist/c65b716f6fb8b4453629d6b46b51f947078649d9cd5a016be88cbf04f84f87f4"
+        },
+        "endpointpe-v4-model": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "c7bf1871231213a03f7a0fe8070e6d68a33c96464d4ddecffe9bae13d932decd",
+            "decoded_size": 18347700,
+            "encoded_sha256": "3dd0c819e5c322b2dca412653218398982932ab073d9d54191546b967eb9afb9",
+            "encoded_size": 6970622,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/endpointpe-v4-model/3dd0c819e5c322b2dca412653218398982932ab073d9d54191546b967eb9afb9"
+        },
+        "global-configuration-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "47377ffccbb4b6e921da538485f4d8f2cc11ba10bc9186b1258135e3e9bfca28",
+            "decoded_size": 62365,
+            "encoded_sha256": "fe1660d766c1aac931c25afa5d6324e208e1e095431e157c27a048010af5203b",
+            "encoded_size": 9913,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-configuration-v1/fe1660d766c1aac931c25afa5d6324e208e1e095431e157c27a048010af5203b"
+        },
+        "global-eventfilterlist-linux-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "597fba01db81888010437bd64e33cb939707ae85ab481ce0c0f6f62043d75d2c",
+            "decoded_size": 2658,
+            "encoded_sha256": "ff32c01938a188392add12e56b8f1159051edc6c1ba6f3ef633936f6755a5d90",
+            "encoded_size": 544,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-eventfilterlist-linux-v1/ff32c01938a188392add12e56b8f1159051edc6c1ba6f3ef633936f6755a5d90"
+        },
+        "global-eventfilterlist-macos-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "b33a66befe7eef0ace67666a03f42dc788f077757e6b1e16483afe76e744b864",
+            "decoded_size": 4324,
+            "encoded_sha256": "731c44d52ca87e6db3f391596587e96a0f2388448920fa144ce53ef396506245",
+            "encoded_size": 773,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-eventfilterlist-macos-v1/731c44d52ca87e6db3f391596587e96a0f2388448920fa144ce53ef396506245"
+        },
+        "global-eventfilterlist-windows-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "2a30e0a996468b99cf2bd71629713d866ba7c51c24aa54c57c467122c8d55ab4",
+            "decoded_size": 29513,
+            "encoded_sha256": "6a1e7be8bb25f2e18eeb7a3bd5611e51fe88bba8712bb46f9ac648ec805ec7d2",
+            "encoded_size": 2966,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-eventfilterlist-windows-v1/6a1e7be8bb25f2e18eeb7a3bd5611e51fe88bba8712bb46f9ac648ec805ec7d2"
+        },
+        "global-exceptionlist-linux": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "efb48796d598412bf50555cece86abacb6b6e803d428ff1093e662ad5babb649",
+            "decoded_size": 8660,
+            "encoded_sha256": "24e4ee785f49744b209fa6e1e64c5896bf4e3849a175f4a885dfe76349db677e",
+            "encoded_size": 1447,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-exceptionlist-linux/24e4ee785f49744b209fa6e1e64c5896bf4e3849a175f4a885dfe76349db677e"
+        },
+        "global-exceptionlist-macos": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "53314c2640d90775f9e2c4faf42abf9b7684b7091ce6ca4b15a5d2d661b92a05",
+            "decoded_size": 46954,
+            "encoded_sha256": "987920eeef96a3e61b1792e7d0c4114dd51bd0714d0109db09757bf1ca333fc5",
+            "encoded_size": 6109,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-exceptionlist-macos/987920eeef96a3e61b1792e7d0c4114dd51bd0714d0109db09757bf1ca333fc5"
+        },
+        "global-exceptionlist-windows": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "7c113026c4e126c26e55fdb210216c8cbbe4bc36c4f77c35533937ce2bd75bc9",
+            "decoded_size": 798996,
+            "encoded_sha256": "cfed0d52f98bb71d57b1dcc841dc2d156d8225b8164f43e4ab68004696cb03c2",
+            "encoded_size": 57589,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-exceptionlist-windows/cfed0d52f98bb71d57b1dcc841dc2d156d8225b8164f43e4ab68004696cb03c2"
+        },
+        "global-trustlist-linux-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "614b22fc1a515442f53135ad6ddfa84e5f5cbfb0cb7d8f5a141d22645d589986",
+            "decoded_size": 2405,
+            "encoded_sha256": "d593c090ed8cc805e0a5b281312c4c6f71c42db7d166fd813788438164d0d5b3",
+            "encoded_size": 494,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-trustlist-linux-v1/d593c090ed8cc805e0a5b281312c4c6f71c42db7d166fd813788438164d0d5b3"
+        },
+        "global-trustlist-macos-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "73a33eb89f524242be6ee5aadf6b389d2472ba479d6dfc4b56d22e79e5865604",
+            "decoded_size": 9402,
+            "encoded_sha256": "96786deb6191f7664d0598473c9f453f3b11fc972656f27bbebe604e7e339b7f",
+            "encoded_size": 1319,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-trustlist-macos-v1/96786deb6191f7664d0598473c9f453f3b11fc972656f27bbebe604e7e339b7f"
+        },
+        "global-trustlist-windows-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "aaeab218a20828574c347e88ecb4eb411ffca9e8496c484327b2213f49e1dc9e",
+            "decoded_size": 50331,
+            "encoded_sha256": "9b2f1394c0a9adca7d99d7de6032500d340bff132ada51c759e999bec7344e12",
+            "encoded_size": 4641,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/global-trustlist-windows-v1/9b2f1394c0a9adca7d99d7de6032500d340bff132ada51c759e999bec7344e12"
+        },
+        "production-malware-signature-v1-linux": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "f82e2fb91c734f23972014d203c005b8aa427fa734dc271baf1a8e42355bcefa",
+            "decoded_size": 648040,
+            "encoded_sha256": "b598c642138f0d529b5293b2ff596b12c396af55d6157a292aa0b53fd53f22ca",
+            "encoded_size": 159607,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-malware-signature-v1-linux/b598c642138f0d529b5293b2ff596b12c396af55d6157a292aa0b53fd53f22ca"
+        },
+        "production-malware-signature-v1-macos": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "2836e9be63ab8b48c1fcc9ae43601cd14fe70e44dd91b8033733839f9775c6da",
+            "decoded_size": 125819,
+            "encoded_sha256": "fa45ad134c08ad541eaada62ce47c2e1aa81991cab9f8a5ab7cf8714b21097f3",
+            "encoded_size": 34566,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-malware-signature-v1-macos/fa45ad134c08ad541eaada62ce47c2e1aa81991cab9f8a5ab7cf8714b21097f3"
+        },
+        "production-malware-signature-v1-windows": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "cd57d5692b5c6322a819c8c5f53f83ad8f994938c3388cf6e0f30df51c8fe0a7",
+            "decoded_size": 2064520,
+            "encoded_sha256": "8b56b64efdf6e6f9b2ae95a9f6e05e2c51d3fc6c5f97b3079b6ce126aacb2b11",
+            "encoded_size": 401864,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-malware-signature-v1-windows/8b56b64efdf6e6f9b2ae95a9f6e05e2c51d3fc6c5f97b3079b6ce126aacb2b11"
+        },
+        "production-ransomware-v1-linux": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "a036a6f6345ffb0331a70b124d31889d0ab65af683a8f4ed02ab46c96da735da",
+            "decoded_size": 261451,
+            "encoded_sha256": "2f0eb2df4abd26c5a275194a778d79347b69179d29e67d6990bc6c7f5da83141",
+            "encoded_size": 40508,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-ransomware-v1-linux/2f0eb2df4abd26c5a275194a778d79347b69179d29e67d6990bc6c7f5da83141"
+        },
+        "production-ransomware-v1-macos": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "d602590e791bfc5c709fbb8d760b96ae661d3d219d69752d6c1f41f8f38b9e45",
+            "decoded_size": 262007,
+            "encoded_sha256": "510a6770fd6d5c083e1e8ea08b61c9e077c2394fc56fa8f537496f1fa2ce53ec",
+            "encoded_size": 41179,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-ransomware-v1-macos/510a6770fd6d5c083e1e8ea08b61c9e077c2394fc56fa8f537496f1fa2ce53ec"
+        },
+        "production-ransomware-v1-windows": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "e3efc40c7e3fc0a590a074011abf990ab120f9f182b3dbca7b32ee58d0e5c3aa",
+            "decoded_size": 246241,
+            "encoded_sha256": "86f9c2a2446c3c9bdc0c53bbba82970316243edbbcff361e646fdb53a54a0855",
+            "encoded_size": 36472,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-ransomware-v1-windows/86f9c2a2446c3c9bdc0c53bbba82970316243edbbcff361e646fdb53a54a0855"
+        },
+        "production-rules-linux-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "0707c7afa18ec0f2ffb1a9f95a97b58e1ba16e8d82e7030c9a56dfd38efd1350",
+            "decoded_size": 894535,
+            "encoded_sha256": "3fb5947bb925d1bc98e8fc7c0d9bc6aaad017f90d17b5db26f798315c2e9aa6c",
+            "encoded_size": 171432,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-rules-linux-v1/3fb5947bb925d1bc98e8fc7c0d9bc6aaad017f90d17b5db26f798315c2e9aa6c"
+        },
+        "production-rules-macos-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "27ff360509b73bedf33b81643edc641fe6fd590e34155eac3337561994966327",
+            "decoded_size": 691737,
+            "encoded_sha256": "cd1a9278ed1151ea38cd7b9f052e0e1ba75f6744596a8a8effca3809e4949c65",
+            "encoded_size": 118326,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-rules-macos-v1/cd1a9278ed1151ea38cd7b9f052e0e1ba75f6744596a8a8effca3809e4949c65"
+        },
+        "production-rules-windows-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "6406c7ba0bad6c48bfd69a964f252a0fbeaac71c25c84d9ecbc57e608b3cb601",
+            "decoded_size": 3075709,
+            "encoded_sha256": "0c3a53c3bd28fc1284d669dafaacd1a8e36304d7abe8f22645f9334e550dcd07",
+            "encoded_size": 674676,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/production-rules-windows-v1/0c3a53c3bd28fc1284d669dafaacd1a8e36304d7abe8f22645f9334e550dcd07"
+        },
+        "ransomware-v1-artifact-windows": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "4f211c08f4e850400658d743eb825e6b19cd896f91e85dde5db28471146ce38b",
+            "decoded_size": 168235,
+            "encoded_sha256": "0aaa2c3e420b2aa4e72bbb8ee9942fe52094bc0b9ff0924544cfac4a288de216",
+            "encoded_size": 20882,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/ransomware-v1-artifact-windows/0aaa2c3e420b2aa4e72bbb8ee9942fe52094bc0b9ff0924544cfac4a288de216"
+        },
+        "tamper-protection-config-v1": {
+            "compression_algorithm": "zlib",
+            "decoded_sha256": "6fd383db741c2dbbd6f1a0d455c8461e9f78356cbb441c48c6c92e3429415a44",
+            "decoded_size": 226,
+            "encoded_sha256": "dd874f8deb80ee1e3f47d330ac7cfffde72445668732b51d318e7a0d8fee88fb",
+            "encoded_size": 162,
+            "encryption_algorithm": "RC4-c51f5065b860947796aeff228ebe409c",
+            "relative_url": "/downloads/endpoint/tamper-protection-config-v1/dd874f8deb80ee1e3f47d330ac7cfffde72445668732b51d318e7a0d8fee88fb"
+        }
+    },
+    "manifest_version": "1.0.1997+2026-08-06-daily",
+    "schema_version": "1.0.0"
+}

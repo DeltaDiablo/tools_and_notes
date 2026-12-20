@@ -1,0 +1,19 @@
+# Generated repository contents
+repository/
+
+# Temporary generated files
+endpoint_urls.txt
+
+# Downloaded archives
+*.zip
+*.tar.gz
+
+
+# Optional build artifacts
+*.log
+complete_artifacts.txt
+complete_artifacts.ps1
+endpoint_urls.txt
+
+# Windows
+Thumbs.db

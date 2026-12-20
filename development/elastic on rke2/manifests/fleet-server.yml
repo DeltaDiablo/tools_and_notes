@@ -1,0 +1,32 @@
+apiVersion: agent.k8s.elastic.co/v1alpha1
+kind: Agent
+metadata:
+  name: {{ fleet_server_name }}
+  namespace: {{ es_namespace }}
+spec:
+  version: 9.5.6
+  mode: fleet
+
+  # Required for Fleet mode
+  kibanaRef:
+    name: {{ kibana_name }}
+  fleetServerRef:
+    name: {{ fleet_server_name }}
+
+  # Required for Fleet enrollment
+  policyID: {{ fleet_policy_id }}
+
+  # Correct modern Elasticsearch reference format
+  elasticsearchRefs:
+    - name: {{ es_cluster_name }}
+
+  daemonSet:
+    podTemplate:
+      spec:
+        securityContext:
+          runAsUser: 0
+
+  http:
+    tls:
+      selfSignedCertificate:
+        disabled: false

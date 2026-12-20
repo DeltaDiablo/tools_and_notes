@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Error</title>
+
+    <style>
+        :root {
+            color-scheme: light dark;
+        }
+
+        body {
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 0 24px;
+            font-family: Tahoma, Geneva, sans-serif;
+            line-height: 1.6;
+        }
+
+        h1 {
+            color: #c62828;
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            margin-top: 28px;
+            border-bottom: 1px solid #777;
+            padding-bottom: 5px;
+        }
+
+        .summary {
+            padding: 16px;
+            border-left: 5px solid #c62828;
+            background-color: rgba(128, 128, 128, 0.12);
+            margin: 20px 0;
+        }
+
+        .check {
+            margin-bottom: 18px;
+        }
+
+        code {
+            background-color: rgba(128, 128, 128, 0.18);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background-color: rgba(128, 128, 128, 0.18);
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        .footer {
+            margin-top: 35px;
+            padding-top: 15px;
+            border-top: 1px solid #777;
+            font-size: 0.9em;
+            opacity: 0.75;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Application Unavailable</h1>
+
+    <div class="summary">
+        <strong>The requested EAR application is currently unavailable.</strong>
+        <br><br>
+        The web service is reachable, but the application could not successfully
+        process the request. This may indicate an application startup, configuration,
+        dependency, deployment, or Kubernetes workload problem.
+    </div>
+
+    <h2>Recommended Checks</h2>
+
+    <div class="check">
+        <strong>1. Check the application pod status</strong>
+
+        <p>
+            Verify that the application pods are running and ready.
+        </p>
+
+        <pre>kubectl get pods -n APPLICATION_NAMESPACE -o wide</pre>
+
+        <p>
+            Look for pods that are not Ready or are reporting states such as
+            <code>CrashLoopBackOff</code>, <code>Error</code>,
+            <code>Pending</code>, or <code>ImagePullBackOff</code>.
+        </p>
+    </div>
+
+    <div class="check">
+        <strong>2. Check the application logs</strong>
+
+        <pre>kubectl logs -n APPLICATION_NAMESPACE POD_NAME</pre>
+
+        <p>
+            If the container has restarted, also check the previous container:
+        </p>
+
+        <pre>kubectl logs -n APPLICATION_NAMESPACE POD_NAME --previous</pre>
+
+        <p>
+            Look for application startup failures, configuration errors,
+            missing resources, failed connections, or exceptions.
+        </p>
+    </div>
+
+    <div class="check">
+        <strong>3. Check Kubernetes events</strong>
+
+        <pre>kubectl describe pod -n APPLICATION_NAMESPACE POD_NAME</pre>
+
+        <p>
+            Review the <strong>Events</strong> section for scheduling failures,
+            failed mounts, image pull errors, probe failures, or container
+            startup problems.
+        </p>
+    </div>
+
+    <div class="check">
+        <strong>4. Verify application configuration</strong>
+
+        <p>Check the workload's configured:</p>
+
+        <ul>
+            <li>ConfigMaps</li>
+            <li>Secrets</li>
+            <li>Environment variables</li>
+            <li>Mounted configuration files</li>
+            <li>Application-specific properties</li>
+            <li>Database or external service endpoints</li>
+        </ul>
+    </div>
+
+    <div class="check">
+        <strong>5. Verify application dependencies</strong>
+
+        <p>
+            Confirm that required backend services are reachable from the
+            application pod, including databases, APIs, authentication
+            services, and other required application services.
+        </p>
+    </div>
+
+    <div class="check">
+        <strong>6. Check health probes</strong>
+
+        <p>
+            Verify that startup, readiness, and liveness probes are succeeding.
+            A running container may still be removed from service if its
+            readiness probe is failing.
+        </p>
+    </div>
+
+    <div class="check">
+        <strong>7. Check resource availability</strong>
+
+        <p>
+            Verify that the pod has sufficient CPU and memory and check whether
+            the container has been terminated or restarted because of resource
+            pressure.
+        </p>
+    </div>
+
+    <h2>Escalation Information</h2>
+
+    <p>
+        If the problem continues, collect the following information before
+        escalating:
+    </p>
+
+    <ul>
+        <li>Application name</li>
+        <li>Namespace</li>
+        <li>Pod name</li>
+        <li>Pod status and restart count</li>
+        <li>Recent application logs</li>
+        <li>Pod Events output</li>
+        <li>Approximate time the failure occurred</li>
+    </ul>
+
+    <div class="footer">
+        Kubernetes / RKE2 Application Error Page
+    </div>
+
+</body>
+</html>

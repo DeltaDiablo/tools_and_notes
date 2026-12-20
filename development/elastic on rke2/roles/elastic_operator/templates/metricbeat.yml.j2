@@ -1,0 +1,19 @@
+apiVersion: beat.k8s.elastic.co/v1beta1
+kind: Beat
+metadata:
+  name: {{ metricbeat_name }}
+  namespace: {{ es_namespace }}
+spec:
+  type: metricbeat
+  version: 9.5.6
+  elasticsearchRef:
+    name: {{ es_cluster_name }}
+  config:
+    output.elasticsearch:
+      hosts: ["https://{{ es_cluster_name }}-es-http.{{ es_namespace }}.svc:9200"]
+      ssl.certificate_authorities: ["/mnt/elastic/{{ es_cluster_name }}-ca.crt"]
+  daemonSet:
+    podTemplate:
+      spec:
+        nodeSelector:
+          node-type: hot

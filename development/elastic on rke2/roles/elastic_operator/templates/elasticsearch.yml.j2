@@ -1,0 +1,67 @@
+apiVersion: elasticsearch.k8s.elastic.co/v1
+kind: Elasticsearch
+metadata:
+  name: {{ es_cluster_name }}
+  namespace: {{ es_namespace }}
+spec:
+  version: 9.5.6
+
+  http:
+    tls:
+      selfSignedCertificate:
+        disabled: false
+
+  nodeSets:
+    - name: master
+      count: 2
+      config:
+        node.roles: ["master"]
+      podTemplate:
+        spec:
+          nodeSelector:
+            node-type: master
+
+    - name: hot
+      count: 10
+      config:
+        node.roles: ["data_hot","ingest"]
+      volumeClaimTemplates:
+        - metadata:
+            name: elasticsearch-data
+          spec:
+            accessModes: ["ReadWriteOnce"]
+            resources:
+              requests:
+                storage: 500Gi
+            storageClassName: fast-ssd
+      podTemplate:
+        spec:
+          nodeSelector:
+            node-type: hot
+
+    - name: cold
+      count: 5
+      config:
+        node.roles: ["data_cold"]
+      volumeClaimTemplates:
+        - metadata:
+            name: elasticsearch-data
+          spec:
+            accessModes: ["ReadWriteOnce"]
+            resources:
+              requests:
+                storage: 2Ti
+            storageClassName: cheap-hdd
+      podTemplate:
+        spec:
+          nodeSelector:
+            node-type: cold
+
+    - name: ml
+      count: 2
+      config:
+        node.roles: ["ml"]
+      podTemplate:
+        spec:
+          nodeSelector:
+            node-type: ml
